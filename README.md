@@ -1,37 +1,25 @@
 ![Waade — Backend engineering and developer tools](assets/profile-header.svg)
 
-I'm a backend engineer building developer tools and interactive guides to how software systems work.
+I'm Amith Athreya, a backend engineer. I build tools for working with browsers and coding agents, and write interactive guides to the systems behind them.
 
-My work spans debugging, AI tooling, observability, and the infrastructure behind agents. I use small implementations and explorable examples to make technical ideas concrete.
+**[Waade Projects](https://waade-projects.vercel.app/)** · [Browse projects](https://waade-projects.vercel.app/#browse) · [Project graph](https://waade-projects.vercel.app/graph/) · [Learn](https://waade-projects.vercel.app/learn/)
 
-**[All projects](https://waade-projects.vercel.app/#projects)** · [Project graph](https://waade-projects.vercel.app/graph/) · [Waade notebook](https://waade-projects.vercel.app/#about)
+## Tools I've built
 
-## Study and reading
+- **[Trailboard](https://waade-projects.vercel.app/trailboard/)** puts Chrome tabs on a canvas. Capture a screenshot, interact with a live tab from its card, or save a trail to reopen as a tab group. [Try the interactive tour](https://trailboard-canvas.vercel.app/tour/).
+- **[Run Inspector](https://waade-projects.vercel.app/run-inspector/)** shows the agent tree, tool calls, and errors from a coding-agent run. Replay a sample in the browser or use the local app to inspect Codex and Claude Code sessions.
+- **[Skill Studio](https://skill-studio-waade.vercel.app/)** is a library and editor for reusable developer playbooks, including debugging and code review.
+- **[POLYLUME](https://stack-play.vercel.app/)** is a sketchpad for system diagrams, flows, and wireframes.
 
-- [Daily](https://waade-projects.vercel.app/daily/) — my private study tracks, task board, and work calendar.
-- [Reading Room](https://waade-projects.vercel.app/books/) — my private book collection, with bookmarks and reading progress.
-- [Second Brain](https://second-brain-obsedian-notion-library.rechargecompare.in/) — a personal research library and Kanban board connected to Notion.
+## Interactive field guides
 
-## Selected work
-
-| Project | What you can explore |
-| --- | --- |
-| [Sazabi — Under the Hood](https://sazabi-field-guide.vercel.app/) | AI observability from signal collection to investigation: architecture, incident simulations, system requirements, and a replication blueprint. |
-| [POLYLUME](https://www.rechargecompare.in/) | A visual workspace for system diagrams, flows, wireframes, and ideas. |
-| [Inside SPACE](https://inside-space.rechargecompare.in/) | An interactive guide to agent sandboxes, command execution, and runtime lifecycle. |
-| [Interactive Paper Library](https://reasearch-paper-impl.rechargecompare.in/) | AI papers explained through animated architectures and interactive articles. |
-
-## Engineering interests
-
-- **Backend systems:** service boundaries, debugging, failure behavior, and production visibility.
-- **AI developer tools:** coding-agent workflows, sandbox execution, and useful context for investigations.
-- **Technical explanations:** diagrams, simulations, and field guides grounded in implementation details.
+- **[Inference Field Guide](https://waade-inference.vercel.app/)** follows a prompt from prefill and decoding through GPU memory, batching, and production scaling.
+- **[Pi Durable](https://waade-projects.vercel.app/pi-durable/)** simulates agent crashes so you can inspect what gets replayed and how the run recovers.
+- **[Inside SPACE](https://inside-space-murex.vercel.app/)** traces a command through an agent sandbox, from execution to cleanup.
+- **[Sazabi — Under the Hood](https://sazabi-field-guide.vercel.app/)** traces production signals through an AI observability system and lets you investigate simulated incidents.
+- **[Interactive Paper Library](https://reasearch-paper-impl-jet.vercel.app/)** explains AI papers with animated architectures and interactive articles.
 
 ## Public code
 
-- [second-brain-obsedian](https://github.com/waade-dev/second-brain-obsedian) — the library and Notion integration project.
 - [code-assistant](https://github.com/waade-dev/code-assistant) — an experiment in building a coding assistant from scratch.
-
----
-
-[waade / projects](https://waade-projects.vercel.app/) · Build to learn. Write to understand.
+- [second-brain-obsedian](https://github.com/waade-dev/second-brain-obsedian) — a personal research library and Kanban board connected to Notion.
