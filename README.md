@@ -1,4 +1,4 @@
-![Waade — Backend engineering and developer tools](assets/profile-header.svg)
+[![Waade — Amith Athreya, developer tools and systems guides](assets/profile-banner.png)](https://waade-projects.vercel.app/)
 
 I'm Amith Athreya, a backend engineer. I build tools for working with browsers and coding agents, and write interactive guides to the systems behind them.
 
